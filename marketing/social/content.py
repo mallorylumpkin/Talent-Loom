@@ -374,6 +374,23 @@ FEED = [
     "Save this and do the math tonight. Drop your number below if you want a gut check.\n\n"
     "Or connect your accounts on TalentLoom and your engagement rate updates on its own. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+
+  # ---------------- Added Nov 28: step layout x brand deals ----------------
+  # p09 (media kit checklist) reached 94 TikTok views with 2.0s avg watch, above recent posts;
+  # numbered steps still hold attention best. Planned for TikTok Dec 20.
+  dict(id="p19", date="2026-12-20", time="11:30", kind="carousel", slides=[
+    dict(t="cover", kicker="Save this", title="Pitch a brand you *already use* in 4 steps"),
+    dict(t="step", n="1", title="List 5 brands you buy", body="Things already in your videos. Your content proves the fit."),
+    dict(t="step", n="2", title="Find the right person", body="Look for a partnerships or influencer contact, not the support inbox."),
+    dict(t="step", n="3", title="Keep it to 4 lines", body="Who you are, why them, one idea, your numbers."),
+    dict(t="step", n="4", title="Attach your media kit", body="Real stats, up to date. Then follow up once."),
+    dict(t="card", title="TalentLoom builds your media kit *from your live stats*"),
+    dict(t="cta", title="Free for creators 18+", body="talentloom.live"),
+  ], caption=(
+    "The easiest first pitch is a brand you already love on camera.\n\n"
+    "Save this for your next pitch. Drop a brand you'd love to work with below.\n\n"
+    "TalentLoom builds your media kit from your connected accounts, so your numbers are always current. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
