@@ -27,6 +27,7 @@ Nov 21: IG p02 (Dec 5 10am). New p15 "A manager just DM'd you" step-by-step caro
 Nov 25: IG p13 (Dec 8 11:30am).
 Nov 26: IG p14 (Dec 10 11:30am). Not yet scheduled: Instagram p15-p18 and all Stories; TikTok p18 (Dec 18 7pm when a slot frees).
 Nov 27-28: IG p15 (Dec 12 11:30am), TikTok p18 (Dec 18 7pm). New p19 brand-pitch step carousel added, served, not yet scheduled (TikTok Dec 20 7pm next).
+Nov 30-Dec 1: IG p16 (Dec 14 11:30am), IG p17 (Dec 16 11:30am). Not yet scheduled: IG p18, p19, Stories; TikTok p19 (Dec 20 7pm).
 
 ## Daily log
 See LOG.md.
