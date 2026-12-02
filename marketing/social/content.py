@@ -391,6 +391,23 @@ FEED = [
     "Save this for your next pitch. Drop a brand you'd love to work with below.\n\n"
     "TalentLoom builds your media kit from your connected accounts, so your numbers are always current. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+
+  # ---------------- Added Dec 2: "before you sign" x brand deals ----------------
+  # TikTok leaders are step carousels (p04, p06) and the media-kit carousel (p09).
+  # This combines the "check before you sign" angle with brand deals. Planned for TikTok Dec 22.
+  dict(id="p20", date="2026-12-22", time="11:30", kind="carousel", slides=[
+    dict(t="cover", kicker="Before you sign", title="4 things to check in *any brand deal*"),
+    dict(t="step", n="1", title="Deliverables", body="How many posts, which platforms, and how many rounds of edits."),
+    dict(t="step", n="2", title="Usage rights", body="Can they run your video as an ad? For how long? That's worth more."),
+    dict(t="step", n="3", title="Exclusivity", body="Are you blocked from working with competitors, and for how long?"),
+    dict(t="step", n="4", title="Payment terms", body="How much, when, and what happens if they pay late. In writing."),
+    dict(t="card", title="Send brands a media kit *built from your live stats*"),
+    dict(t="cta", title="Free for creators 18+", body="talentloom.live"),
+  ], caption=(
+    "A brand deal email is exciting. Read the terms before you say yes.\n\n"
+    "Save this for your next offer, and send it to a creator friend who just got one.\n\n"
+    "TalentLoom builds your media kit from your connected accounts, so brands see current numbers. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
