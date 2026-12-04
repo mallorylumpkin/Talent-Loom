@@ -30,6 +30,7 @@ Nov 27-28: IG p15 (Dec 12 11:30am), TikTok p18 (Dec 18 7pm). New p19 brand-pitch
 Nov 30-Dec 1: IG p16 (Dec 14 11:30am), IG p17 (Dec 16 11:30am). Not yet scheduled: IG p18, p19, Stories; TikTok p19 (Dec 20 7pm).
 Dec 2: TikTok p19 (Dec 20 7pm). New p20 brand-deal "before you sign" carousel added and served.
 Dec 3: IG p18 (Dec 18 11:30am), IG p19 (Dec 20 11:30am). Not yet scheduled: IG p20, Stories; TikTok p20 (Dec 22 7pm).
+Dec 4: IG p20 (Dec 22 11:30am), TikTok p20 (Dec 22 7pm). New p21 "spot a fake agency" step carousel added and served; not yet scheduled (TikTok Dec 24 7pm next, then IG).
 
 ## Daily log
 See LOG.md.
