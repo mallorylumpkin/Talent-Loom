@@ -408,6 +408,22 @@ FEED = [
     "Save this for your next offer, and send it to a creator friend who just got one.\n\n"
     "TalentLoom builds your media kit from your connected accounts, so brands see current numbers. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 4: step layout x villain (fake agencies) ----------------
+  # Step carousels (p04, p06, p09) and the anti-scam/"before you sign" angle (m01, r06) carry TikTok.
+  # Manager-facing posts (p08, p10) are weakest, so this stays creator-facing. Planned for TikTok Dec 24.
+  dict(id="p21", date="2026-12-24", time="11:30", kind="carousel", slides=[
+    dict(t="cover", kicker="Save this", title="Spot a *fake agency* in 4 checks"),
+    dict(t="step", n="1", title="They charge you to join", body="Sign-up fees, \"training\" fees, paid portfolios. A legit manager doesn't charge you to sign."),
+    dict(t="step", n="2", title="They guarantee results", body="Guaranteed deals or follower growth. Nobody can promise that."),
+    dict(t="step", n="3", title="You can't check their work", body="No real roster, no creators you can message and ask."),
+    dict(t="step", n="4", title="They rush you", body="\"Sign today or lose the spot.\" Real offers give you time to read."),
+    dict(t="card", title="Every company on TalentLoom is *vetted* before it can search for creators"),
+    dict(t="cta", title="Free for creators 18+", body="talentloom.live"),
+  ], caption=(
+    "If an \"agency\" DMs you, run these 4 checks before you reply.\n\n"
+    "Save this and send it to a creator friend who just got a DM like that.\n\n"
+    "Every company on TalentLoom is vetted before it can search for creators. Free for creators 18+. Link in bio.\n\n"
+    + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
