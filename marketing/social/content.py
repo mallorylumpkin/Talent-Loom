@@ -424,6 +424,22 @@ FEED = [
     "Save this and send it to a creator friend who just got a DM like that.\n\n"
     "Every company on TalentLoom is vetted before it can search for creators. Free for creators 18+. Link in bio.\n\n"
     + TAGS_CREATOR)),
+  # ---------------- Added Dec 5: step layout x brand deals (pricing) ----------------
+  # Brand-deal step carousels (p09 media kit) and simple creator-facing product posts (p11) reach on TikTok.
+  # Creator-facing, no rate numbers or stats invented. Planned for TikTok Dec 26.
+  dict(id="p22", date="2026-12-26", time="11:30", kind="carousel", slides=[
+    dict(t="cover", kicker="Save this", title="A brand asked *your rate*. Do this first."),
+    dict(t="step", n="1", title="Ask for the brief", body="Deliverables, platforms, timeline. You can't price what you haven't seen."),
+    dict(t="step", n="2", title="Know your averages", body="Average views on your last 10 posts. That's what they're really buying."),
+    dict(t="step", n="3", title="Price the extras", body="Usage rights and exclusivity are separate line items. Ask about both."),
+    dict(t="step", n="4", title="Send it with proof", body="Quote plus a media kit with current numbers, in one reply."),
+    dict(t="card", title="TalentLoom builds your media kit *from your connected accounts*"),
+    dict(t="cta", title="Free for creators 18+", body="talentloom.live"),
+  ], caption=(
+    "\"What's your rate?\" is the scariest DM a small creator gets. Do these 4 things before you answer.\n\n"
+    "Save this for the next one, and send it to a creator friend who's about to quote a brand.\n\n"
+    "TalentLoom builds your media kit from your connected accounts, so brands see current numbers. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
