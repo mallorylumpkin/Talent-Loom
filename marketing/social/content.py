@@ -440,6 +440,22 @@ FEED = [
     "Save this for the next one, and send it to a creator friend who's about to quote a brand.\n\n"
     "TalentLoom builds your media kit from your connected accounts, so brands see current numbers. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 6: step layout x brand deals (follow-up) ----------------
+  # Creator-facing checklist/step carousels (p09, p11, p12) keep clearing ~90-110 TikTok views on day one.
+  # Practical brand-deal how-to, no invented stats. Planned for TikTok Dec 28, IG Dec 28.
+  dict(id="p23", date="2026-12-28", time="11:30", kind="carousel", slides=[
+    dict(t="cover", kicker="Save this", title="A brand *went quiet*? Follow up in 4 steps."),
+    dict(t="step", n="1", title="Wait a few business days", body="People are busy. One quiet week isn't a no."),
+    dict(t="step", n="2", title="Reply in the same thread", body="Keep the context. Don't make them search for your last email."),
+    dict(t="step", n="3", title="Add something new", body="A recent post that fits their product, or your updated numbers."),
+    dict(t="step", n="4", title="Give an easy yes", body="One clear question: \"Want me to send a quote for one video?\""),
+    dict(t="card", title="Send brands a media kit *built from your live stats*"),
+    dict(t="cta", title="Free for creators 18+", body="talentloom.live"),
+  ], caption=(
+    "A quiet inbox isn't always a no. Sometimes the pitch just needs one good follow-up.\n\n"
+    "Save this for the next pitch that goes quiet, and send it to a creator friend who's waiting on a reply.\n\n"
+    "TalentLoom builds your media kit from your connected accounts, so brands see current numbers. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
