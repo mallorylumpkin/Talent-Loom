@@ -33,6 +33,7 @@ Dec 3: IG p18 (Dec 18 11:30am), IG p19 (Dec 20 11:30am). Not yet scheduled: IG p
 Dec 4: IG p20 (Dec 22 11:30am), TikTok p20 (Dec 22 7pm). New p21 "spot a fake agency" step carousel added and served; not yet scheduled (TikTok Dec 24 7pm next, then IG).
 Dec 5: IG p21 (Dec 24 11:30am), TikTok p21 (Dec 24 7pm). New p22 "a brand asked your rate" step carousel added and served; not yet scheduled (Dec 26 next on both).
 Dec 6: IG p22 (Dec 26 11:30am). New p23 "a brand went quiet? follow up" step carousel added and served; not yet scheduled. TikTok next: p22 (Dec 26 7pm), then p23 (Dec 28).
+Dec 7: TikTok p22 (Dec 26 7pm). New p24 "your brand post is live, now do this" step carousel added and served; not yet scheduled. Next on both: p23 (Dec 28), then p24 (Dec 30).
 
 ## Daily log
 See LOG.md.
