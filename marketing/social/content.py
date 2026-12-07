@@ -456,6 +456,22 @@ FEED = [
     "Save this for the next pitch that goes quiet, and send it to a creator friend who's waiting on a reply.\n\n"
     "TalentLoom builds your media kit from your connected accounts, so brands see current numbers. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 7: step layout x brand deals (after the post) ----------------
+  # Creator-facing brand-deal step carousels keep the TikTok baseline; completes the pitch -> rate -> follow-up arc.
+  # No invented stats. Planned for TikTok Dec 30, IG Dec 30.
+  dict(id="p24", date="2026-12-30", time="11:30", kind="carousel", slides=[
+    dict(t="cover", kicker="Save this", title="Your brand post is live. *Now do this.*"),
+    dict(t="step", n="1", title="Send the results", body="Views, likes, comments, saves, a week after posting. Screenshots, no chasing."),
+    dict(t="step", n="2", title="Say what worked", body="One line on which part your audience reacted to most."),
+    dict(t="step", n="3", title="Ask about next time", body="\"Any campaigns coming up I'd fit?\" One deal can lead to the next."),
+    dict(t="step", n="4", title="Add it to your kit", body="Logo, deliverable, results. Your next pitch gets easier."),
+    dict(t="card", title="Your TalentLoom stats *update on their own*"),
+    dict(t="cta", title="Free for creators 18+", body="talentloom.live"),
+  ], caption=(
+    "The deal isn't over when the post goes live. These 4 steps are how one brand deal turns into the next one.\n\n"
+    "Save this for after your next sponsored post, and send it to a creator friend who just landed one.\n\n"
+    "Connect your accounts once and your TalentLoom stats update on their own, so your media kit is always current. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
