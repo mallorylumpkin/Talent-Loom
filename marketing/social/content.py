@@ -472,6 +472,22 @@ FEED = [
     "Save this for after your next sponsored post, and send it to a creator friend who just landed one.\n\n"
     "Connect your accounts once and your TalentLoom stats update on their own, so your media kit is always current. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 8: step layout x new-year setup ----------------
+  # TikTok: creator-facing step/checklist posts (p09, p11, p12) hold ~90-110 day-one views; scam-warning m02 stalled at 5.
+  # Practical, no invented stats. Planned for TikTok Jan 1, IG Jan 1.
+  dict(id="p25", date="2027-01-01", time="11:30", kind="carousel", slides=[
+    dict(t="cover", kicker="Save this", title="Set up your *creator year* in 4 steps."),
+    dict(t="step", n="1", title="Write down your starting numbers", body="Followers, average views on your last 10 posts, engagement rate. Your baseline."),
+    dict(t="step", n="2", title="Say your niche in one line", body="Put it first in your bio so a stranger gets it in 5 seconds."),
+    dict(t="step", n="3", title="Pick a rhythm you can keep", body="Three posts a week you hit beats daily posts you drop by February."),
+    dict(t="step", n="4", title="List 5 brands you already use", body="Those are your first pitches. Your content already proves the fit."),
+    dict(t="card", title="Make your profile so managers *can find you*"),
+    dict(t="cta", title="Free for creators 18+", body="talentloom.live"),
+  ], caption=(
+    "New year, clean start. Do these 4 things this week and the rest of the year gets easier.\n\n"
+    "Save this, and send it to a creator friend who's making 2027 their year.\n\n"
+    "Connect your accounts on TalentLoom and your follower count, average views and engagement rate update on their own. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
