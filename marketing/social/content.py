@@ -488,6 +488,22 @@ FEED = [
     "Save this, and send it to a creator friend who's making 2027 their year.\n\n"
     "Connect your accounts on TalentLoom and your follower count, average views and engagement rate update on their own. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 9: step layout x manager said no ----------------
+  # TikTok p13 ("3 numbers managers check... Do you know yours?") got the best avg watch yet (2.89s, n=1).
+  # Creator-facing, no invented stats. Planned for TikTok Jan 3, IG Jan 3.
+  dict(id="p26", date="2027-01-03", time="11:30", kind="carousel", slides=[
+    dict(t="cover", kicker="Save this", title="A manager *said no*. Do this next."),
+    dict(t="step", n="1", title="Ask one question", body="\"What would you want to see from me in 6 months?\" Then thank them."),
+    dict(t="step", n="2", title="Keep your rhythm", body="Don't stop posting to rethink everything. Consistency is part of the pitch."),
+    dict(t="step", n="3", title="Track your numbers", body="Average views and engagement rate, once a month. Growth is easier to show than to claim."),
+    dict(t="step", n="4", title="Let more managers look", body="One no is one opinion. Be findable by the next one."),
+    dict(t="card", title="Turn on discovery so vetted managers *can find you*"),
+    dict(t="cta", title="Free for creators 18+", body="talentloom.live"),
+  ], caption=(
+    "A no from one manager isn't a verdict on your content. Here's what to do with it.\n\n"
+    "Save this for the next no, and send it to a creator friend who just heard one.\n\n"
+    "On TalentLoom your profile stays hidden until you turn on discovery, and only vetted companies can search for creators. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
