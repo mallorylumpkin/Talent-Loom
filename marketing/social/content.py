@@ -504,6 +504,22 @@ FEED = [
     "Save this for the next no, and send it to a creator friend who just heard one.\n\n"
     "On TalentLoom your profile stays hidden until you turn on discovery, and only vetted companies can search for creators. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 10: question hook x step layout ----------------
+  # TikTok p13 (question hook "Do you know yours?") had the best avg watch so far (2.85s vs ~1-1.8s). Test a question cover.
+  # Creator-facing, practical, no invented stats. Planned for Jan 5 on both.
+  dict(id="p27", date="2027-01-05", time="11:30", kind="carousel", slides=[
+    dict(t="cover", kicker="Save this", title="Posting a lot but *not growing*? Check these 4."),
+    dict(t="step", n="1", title="Your first second", body="Does the first frame or line say what the post is about? If not, people scroll."),
+    dict(t="step", n="2", title="One clear niche", body="Could a stranger say what you post about after 3 posts? Pick the lane you enjoy most."),
+    dict(t="step", n="3", title="Your first hour", body="Reply to every comment soon after posting. Conversations bring people back."),
+    dict(t="step", n="4", title="A rhythm you can keep", body="Three posts a week you can sustain beat seven you can't."),
+    dict(t="card", title="When you're ready, let vetted managers *find you*"),
+    dict(t="cta", title="Free for creators 18+", body="talentloom.live"),
+  ], caption=(
+    "Posting a lot and still stuck? Before you change everything, check these 4 things.\n\n"
+    "Which one is your sticking point? Tell us below, and save this for your next slow week.\n\n"
+    "On TalentLoom your profile stays hidden until you turn on discovery, and only vetted companies can search for creators. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
