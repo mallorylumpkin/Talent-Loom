@@ -520,6 +520,22 @@ FEED = [
     "Which one is your sticking point? Tell us below, and save this for your next slow week.\n\n"
     "On TalentLoom your profile stays hidden until you turn on discovery, and only vetted companies can search for creators. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 11: step layout x media kit checklist ----------------
+  # Save-worthy checklist/step formats are the steadiest TikTok performers (p12 111, p09/p11 ~90-100).
+  # Creator-facing, practical, no invented stats. Planned for Jan 7 on both.
+  dict(id="p28", date="2027-01-07", time="11:30", kind="carousel", slides=[
+    dict(t="cover", kicker="Save this", title="Your media kit needs *these 4 things*."),
+    dict(t="step", n="1", title="Who you are in one line", body="Your niche and your platforms. A brand should get it in 5 seconds."),
+    dict(t="step", n="2", title="Current numbers", body="Followers, average views, engagement rate. Put the date next to them."),
+    dict(t="step", n="3", title="Who watches", body="Audience basics from your platform insights: top locations and age range."),
+    dict(t="step", n="4", title="Proof and contact", body="Past brand work or your 3 best posts, plus one way to reach you."),
+    dict(t="card", title="TalentLoom builds your media kit *from your connected accounts*"),
+    dict(t="cta", title="Free for creators 18+", body="talentloom.live"),
+  ], caption=(
+    "A media kit doesn't need to be fancy. It needs these 4 things, and they need to be current.\n\n"
+    "Save this before your next pitch, and send it to a creator friend who's still using last year's numbers.\n\n"
+    "TalentLoom builds your media kit from your connected accounts, so brands see current numbers. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
