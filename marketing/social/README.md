@@ -36,6 +36,7 @@ Dec 6: IG p22 (Dec 26 11:30am). New p23 "a brand went quiet? follow up" step car
 Dec 7: TikTok p22 (Dec 26 7pm). New p24 "your brand post is live, now do this" step carousel added and served; not yet scheduled. Next on both: p23 (Dec 28), then p24 (Dec 30).
 Dec 8-10: IG p23 (Dec 28), TikTok p23 (Dec 28 7pm), IG p24 (Dec 30 11:30am). New p25, p26, p27 (question-hook "not growing? check these 4") added and served; not yet scheduled.
 Dec 11: TikTok p24 (Dec 30 7pm). New p28 "your media kit needs these 4 things" step carousel added and served; not yet scheduled. Next on both: p25 (Jan 1), p26 (Jan 3), p27 (Jan 5), p28 (Jan 7).
+Dec 12: IG p25 (Jan 1 11:30am). Not yet scheduled: IG p26-p28, Stories; TikTok p25 (Jan 1 7pm), p26-p28.
 
 ## Daily log
 See LOG.md.
