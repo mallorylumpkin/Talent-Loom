@@ -39,6 +39,7 @@ Dec 11: TikTok p24 (Dec 30 7pm). New p28 "your media kit needs these 4 things" s
 Dec 12: IG p25 (Jan 1 11:30am). Not yet scheduled: IG p26-p28, Stories; TikTok p25 (Jan 1 7pm), p26-p28.
 Dec 14: IG p26 (Jan 3 11:30am). Not yet scheduled: IG p27-p28, Stories; TikTok p26 (Jan 3 7pm), p27-p28.
 Dec 15: TikTok p26 (Jan 3 7pm). Not yet scheduled: IG p27-p28, Stories; TikTok p27-p28 (Jan 5, Jan 7).
+Dec 16: IG p27 (Jan 5 11:30am). Not yet scheduled: IG p28, Stories; TikTok p27-p28 (Jan 5, Jan 7 7pm).
 
 ## Daily log
 See LOG.md.
