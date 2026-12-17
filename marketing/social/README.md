@@ -40,6 +40,7 @@ Dec 12: IG p25 (Jan 1 11:30am). Not yet scheduled: IG p26-p28, Stories; TikTok p
 Dec 14: IG p26 (Jan 3 11:30am). Not yet scheduled: IG p27-p28, Stories; TikTok p26 (Jan 3 7pm), p27-p28.
 Dec 15: TikTok p26 (Jan 3 7pm). Not yet scheduled: IG p27-p28, Stories; TikTok p27-p28 (Jan 5, Jan 7).
 Dec 16: IG p27 (Jan 5 11:30am). Not yet scheduled: IG p28, Stories; TikTok p27-p28 (Jan 5, Jan 7 7pm).
+Dec 17: TikTok p27 (Jan 5 7pm). New p29 "turn your best post into your next 3" step carousel added and pushed; not yet scheduled. Not yet scheduled: IG p28-p29, Stories; TikTok p28-p29 (Jan 7, Jan 9 7pm).
 
 ## Daily log
 See LOG.md.

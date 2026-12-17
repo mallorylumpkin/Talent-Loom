@@ -536,6 +536,22 @@ FEED = [
     "Save this before your next pitch, and send it to a creator friend who's still using last year's numbers.\n\n"
     "TalentLoom builds your media kit from your connected accounts, so brands see current numbers. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 17: step layout x repeat what worked ----------------
+  # Plain how-to step cover, the TikTok format with the most ~75-111 view posts (though p17, also a how-to, stalled at 6).
+  # Creator-facing, practical, no invented stats. Planned for Jan 9 on both.
+  dict(id="p29", date="2027-01-09", time="11:30", kind="carousel", slides=[
+    dict(t="cover", kicker="Save this", title="Turn your *best post* into your next 3"),
+    dict(t="step", n="1", title="Find it", body="Sort your last 30 days by views. Then check which one got the most saves."),
+    dict(t="step", n="2", title="Name why it worked", body="The topic, the first line or the format? Pick one."),
+    dict(t="step", n="3", title="Keep that, change the rest", body="Same topic with a new first line. Same format with a new topic. Or answer a comment."),
+    dict(t="step", n="4", title="Compare after a week", body="Keep what held up and drop what didn't. Then do it again next month."),
+    dict(t="card", title="Connect your accounts and your stats *update on their own*"),
+    dict(t="cta", title="Free for creators 18+", body="talentloom.live"),
+  ], caption=(
+    "Out of ideas? Your best post already has the next three in it.\n\n"
+    "Save this for your next planning day, and tell us below: what was your best post this month about?\n\n"
+    "Connect your accounts on TalentLoom and your follower count, average views and engagement rate update on their own. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
