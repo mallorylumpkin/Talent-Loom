@@ -552,6 +552,22 @@ FEED = [
     "Save this for your next planning day, and tell us below: what was your best post this month about?\n\n"
     "Connect your accounts on TalentLoom and your follower count, average views and engagement rate update on their own. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 19: Reel version of p18 ----------------
+  # IG Reels have averaged more reach than carousels, and TikTok failed p18 because photo posts weren't publishing.
+  # Planned for TikTok Dec 21 7pm, IG Dec 23 6pm.
+  dict(id="r10", date="2026-12-23", time="18:00", kind="reel", scenes=[
+    dict(lines=["Do you know your", "*engagement rate?*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "Pick your last 10 posts"], d=2.0, step=True),
+    dict(lines=["Step 2", "Add likes + comments on each"], d=2.2, step=True),
+    dict(lines=["Step 3", "Divide by your followers"], d=2.0, step=True),
+    dict(lines=["Step 4", "Times 100, then average"], d=2.2, step=True),
+    dict(lines=["Or let TalentLoom", "calculate it for you"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "Do you know your engagement rate? Here's how to work it out from your last 10 posts.\n\n"
+    "Save this, do the math tonight and drop your number below.\n\n"
+    "Or connect your accounts on TalentLoom and your engagement rate updates on its own. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
