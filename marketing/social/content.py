@@ -568,6 +568,35 @@ FEED = [
     "Save this, do the math tonight and drop your number below.\n\n"
     "Or connect your accounts on TalentLoom and your engagement rate updates on its own. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 21: Reel versions of p20 and p21 for TikTok ----------------
+  # TikTok photo posts failed twice (p18 Dec 18, p19 Dec 20: Buffer says TikTok photo publishing has issues).
+  # These replace the TikTok carousels p20 (Dec 22 7pm) and p21 (Dec 24 7pm). IG keeps the carousels.
+  dict(id="r11", date="2026-12-22", time="19:00", kind="reel", scenes=[
+    dict(lines=["Got a brand deal?", "*Check these 4 first*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "Deliverables and rounds of edits"], d=2.2, step=True),
+    dict(lines=["Step 2", "Usage rights: can it run as an ad?"], d=2.4, step=True),
+    dict(lines=["Step 3", "Exclusivity: who you can't work with"], d=2.4, step=True),
+    dict(lines=["Step 4", "Payment terms, in writing"], d=2.2, step=True),
+    dict(lines=["Send a media kit", "*built from your live stats*"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "Got a brand deal offer? Check these 4 things before you say yes.\n\n"
+    "Save this and send it to a creator friend who just got one.\n\n"
+    "TalentLoom builds your media kit from your connected accounts, so brands see current numbers. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  dict(id="r12", date="2026-12-24", time="19:00", kind="reel", scenes=[
+    dict(lines=["An \"agency\" DM'd you?", "*Run these 4 checks*"], d=2.0, instant=True),
+    dict(lines=["Red flag 1", "They charge you to join"], d=2.2, step=True),
+    dict(lines=["Red flag 2", "They guarantee results"], d=2.2, step=True),
+    dict(lines=["Red flag 3", "You can't check their work"], d=2.2, step=True),
+    dict(lines=["Red flag 4", "They rush you to sign"], d=2.2, step=True),
+    dict(lines=["Every company on TalentLoom", "is *vetted* first"], d=2.4),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "An \"agency\" just DM'd you? Run these 4 checks before you reply.\n\n"
+    "Save this and send it to a creator friend who just got a DM like that.\n\n"
+    "Every company on TalentLoom is vetted before it can search for creators. Free for creators 18+. Link in bio.\n\n"
+    + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
