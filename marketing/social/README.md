@@ -43,6 +43,7 @@ Dec 16: IG p27 (Jan 5 11:30am). Not yet scheduled: IG p28, Stories; TikTok p27-p
 Dec 17: TikTok p27 (Jan 5 7pm). New p29 "turn your best post into your next 3" step carousel added and pushed; not yet scheduled. Not yet scheduled: IG p28-p29, Stories; TikTok p28-p29 (Jan 7, Jan 9 7pm).
 Dec 18: IG p18 failed at 11:30am (temporary network error), rescheduled to Dec 19 11:30am. Not yet scheduled: IG p28-p29, Stories; TikTok p28-p29 (Jan 7, Jan 9 7pm).
 Dec 19: TikTok p18 failed Dec 18 (TikTok photo-post outage), left unscheduled. New Reel r10 (video version of p18): TikTok Dec 21 7pm, IG Dec 23 6pm. Not yet scheduled: p28-p29 on both (Jan 7, Jan 9), Stories.
+Dec 22: New Reels r13 (video of p22) and r14 (video of p29). TikTok p22 slot (Dec 26 7pm) now uses r13; TikTok r14 (Jan 9 7pm); IG p29 (Jan 9 11:30am). Not yet scheduled: Stories.
 
 ## Daily log
 See LOG.md.
