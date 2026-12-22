@@ -597,6 +597,35 @@ FEED = [
     "Save this and send it to a creator friend who just got a DM like that.\n\n"
     "Every company on TalentLoom is vetted before it can search for creators. Free for creators 18+. Link in bio.\n\n"
     + TAGS_CREATOR)),
+  # ---------------- Added Dec 22: Reel versions of p22 and p29 for TikTok ----------------
+  # TikTok photo posts failed 2 of 2 (Dec 18, Dec 20); r10 video published fine Dec 21. Status page unverified.
+  # r13 replaces the TikTok p22 carousel (Dec 26 7pm); r14 is TikTok's version of p29 (Jan 9 7pm). No new claims.
+  dict(id="r13", date="2026-12-26", time="19:00", kind="reel", scenes=[
+    dict(lines=["A brand asked your rate?", "*Do this first*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "Ask for the brief"], d=2.0, step=True),
+    dict(lines=["Step 2", "Know your average views"], d=2.2, step=True),
+    dict(lines=["Step 3", "Price usage rights and exclusivity"], d=2.4, step=True),
+    dict(lines=["Step 4", "Send your quote with a media kit"], d=2.4, step=True),
+    dict(lines=["TalentLoom builds your media kit", "*from your connected accounts*"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "\"What's your rate?\" Do these 4 things before you answer.\n\n"
+    "Save this and send it to a creator friend who's about to quote a brand.\n\n"
+    "TalentLoom builds your media kit from your connected accounts, so brands see current numbers. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  dict(id="r14", date="2027-01-09", time="19:00", kind="reel", scenes=[
+    dict(lines=["Out of ideas?", "*Use your best post*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "Sort last 30 days by views"], d=2.2, step=True),
+    dict(lines=["Step 2", "Name why it worked"], d=2.0, step=True),
+    dict(lines=["Step 3", "Keep that, change the rest"], d=2.2, step=True),
+    dict(lines=["Step 4", "Compare after a week"], d=2.0, step=True),
+    dict(lines=["Connect your accounts and", "your stats *update on their own*"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "Out of ideas? Your best post already has the next three in it.\n\n"
+    "Save this and tell us below: what was your best post this month about?\n\n"
+    "Connect your accounts on TalentLoom and your stats update on their own. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
