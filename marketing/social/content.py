@@ -626,6 +626,35 @@ FEED = [
     "Save this and tell us below: what was your best post this month about?\n\n"
     "Connect your accounts on TalentLoom and your stats update on their own. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 23: Reel versions of p23 and p19 for TikTok ----------------
+  # No TikTok photo post has published since Dec 16 (p18, p19 failed); r10, r11 videos published fine.
+  # r15 replaces the TikTok p23 carousel (Dec 28 7pm). r16 = p19, which never reached TikTok (Jan 11 7pm). No new claims.
+  dict(id="r15", date="2026-12-28", time="19:00", kind="reel", scenes=[
+    dict(lines=["A brand went quiet?", "*Follow up like this*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "Wait a few business days"], d=2.0, step=True),
+    dict(lines=["Step 2", "Reply in the same thread"], d=2.0, step=True),
+    dict(lines=["Step 3", "Add something new"], d=2.0, step=True),
+    dict(lines=["Step 4", "Ask one easy yes question"], d=2.2, step=True),
+    dict(lines=["Send brands a media kit", "*built from your live stats*"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "A brand went quiet? Follow up in 4 steps.\n\n"
+    "Save this and send it to a creator friend who's waiting on a reply.\n\n"
+    "TalentLoom builds your media kit from your connected accounts, so brands see current numbers. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  dict(id="r16", date="2027-01-11", time="19:00", kind="reel", scenes=[
+    dict(lines=["Your first brand pitch?", "*Start with one you use*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "List 5 brands you buy"], d=2.0, step=True),
+    dict(lines=["Step 2", "Find the partnerships contact"], d=2.2, step=True),
+    dict(lines=["Step 3", "Keep it to 4 lines"], d=2.0, step=True),
+    dict(lines=["Step 4", "Attach your media kit"], d=2.0, step=True),
+    dict(lines=["TalentLoom builds your media kit", "*from your live stats*"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "The easiest first pitch is a brand you already love on camera.\n\n"
+    "Save this and drop a brand you'd love to work with below.\n\n"
+    "TalentLoom builds your media kit from your connected accounts, so your numbers are always current. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
