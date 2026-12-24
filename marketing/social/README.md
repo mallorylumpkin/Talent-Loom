@@ -45,6 +45,7 @@ Dec 18: IG p18 failed at 11:30am (temporary network error), rescheduled to Dec 1
 Dec 19: TikTok p18 failed Dec 18 (TikTok photo-post outage), left unscheduled. New Reel r10 (video version of p18): TikTok Dec 21 7pm, IG Dec 23 6pm. Not yet scheduled: p28-p29 on both (Jan 7, Jan 9), Stories.
 Dec 22: New Reels r13 (video of p22) and r14 (video of p29). TikTok p22 slot (Dec 26 7pm) now uses r13; TikTok r14 (Jan 9 7pm); IG p29 (Jan 9 11:30am). Not yet scheduled: Stories.
 Dec 23: New Reels r15 (video of p23) and r16 (video of p19). TikTok p23 slot (Dec 28 7pm) now uses r15; TikTok r16 (Jan 11 7pm). Not yet scheduled: Stories; IG versions of r11-r16.
+Dec 24: New Reel r17 (video of p24); TikTok p24 slot (Dec 30 7pm) now uses r17. IG Stories started: story-2026-11-05 (Dec 25 9am, signup link), story-2026-11-06 (Dec 27 9am). Skip date-bound Stories (11-09, 11-15, 11-16, 11-17, 11-26, 11-30, 12-04).
 
 ## Daily log
 See LOG.md.
