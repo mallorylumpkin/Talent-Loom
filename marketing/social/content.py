@@ -655,6 +655,22 @@ FEED = [
     "Save this and drop a brand you'd love to work with below.\n\n"
     "TalentLoom builds your media kit from your connected accounts, so your numbers are always current. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 24: Reel version of p24 for TikTok ----------------
+  # TikTok photo-post status still unconfirmed (p18, p19 failed); 3 of 3 videos since Dec 21 published.
+  # r17 replaces the TikTok p24 carousel (Dec 30 7pm). No new claims.
+  dict(id="r17", date="2026-12-30", time="19:00", kind="reel", scenes=[
+    dict(lines=["Your brand post is live?", "*Now do this*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "Send the results a week later"], d=2.2, step=True),
+    dict(lines=["Step 2", "Say what worked"], d=2.0, step=True),
+    dict(lines=["Step 3", "Ask about next time"], d=2.0, step=True),
+    dict(lines=["Step 4", "Add it to your media kit"], d=2.0, step=True),
+    dict(lines=["Your TalentLoom stats", "*update on their own*"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "The deal isn't over when the post goes live. These 4 steps turn one brand deal into the next.\n\n"
+    "Save this for after your next sponsored post.\n\n"
+    "Connect your accounts once and your TalentLoom stats update on their own. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
