@@ -671,6 +671,36 @@ FEED = [
     "Save this for after your next sponsored post.\n\n"
     "Connect your accounts once and your TalentLoom stats update on their own. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 25: Reel versions of p25 and p14 for TikTok ----------------
+  # TikTok photo posts failed Dec 18 and Dec 20; 4 of 4 videos since Dec 21 published.
+  # r18 replaces the TikTok p25 carousel (Jan 1 7pm). r19 = video of p14, one of the two best
+  # TikTok posts so far (87 views, Dec 10), for Jan 13 7pm. No new claims.
+  dict(id="r18", date="2027-01-01", time="19:00", kind="reel", scenes=[
+    dict(lines=["Set up your creator year", "*in 4 steps*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "Write down your starting numbers"], d=2.2, step=True),
+    dict(lines=["Step 2", "Say your niche in one line"], d=2.0, step=True),
+    dict(lines=["Step 3", "Pick a rhythm you can keep"], d=2.0, step=True),
+    dict(lines=["Step 4", "List 5 brands you already use"], d=2.2, step=True),
+    dict(lines=["Your TalentLoom stats", "*update on their own*"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "New year, clean start. Do these 4 things this week and the rest of the year gets easier.\n\n"
+    "Save this, and send it to a creator friend who's making 2027 their year.\n\n"
+    "Connect your accounts on TalentLoom and your stats update on their own. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  dict(id="r19", date="2027-01-13", time="19:00", kind="reel", scenes=[
+    dict(lines=["Get found by a manager", "*in 4 steps*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "Say your niche in line one"], d=2.0, step=True),
+    dict(lines=["Step 2", "Pin your 3 best posts"], d=2.0, step=True),
+    dict(lines=["Step 3", "Know your numbers"], d=2.0, step=True),
+    dict(lines=["Step 4", "Be where they search"], d=2.0, step=True),
+    dict(lines=["Make a free TalentLoom profile", "*turn on discovery when ready*"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "Managers search by niche first. Make it easy for them to find you.\n\n"
+    "Save this and fix one step tonight.\n\n"
+    "Make a free TalentLoom profile and turn on discovery when you're ready. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
