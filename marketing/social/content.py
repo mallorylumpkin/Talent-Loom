@@ -701,6 +701,22 @@ FEED = [
     "Save this and fix one step tonight.\n\n"
     "Make a free TalentLoom profile and turn on discovery when you're ready. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 26: Reel version of p26 for TikTok ----------------
+  # TikTok photo posts failed Dec 18 and Dec 20; 5 of 5 videos since Dec 21 published.
+  # r20 replaces the TikTok p26 carousel (Jan 3 7pm). No new claims.
+  dict(id="r20", date="2027-01-03", time="19:00", kind="reel", scenes=[
+    dict(lines=["A manager said no?", "*Do this next*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "Ask one question, then thank them"], d=2.2, step=True),
+    dict(lines=["Step 2", "Keep your rhythm"], d=2.0, step=True),
+    dict(lines=["Step 3", "Track your numbers monthly"], d=2.0, step=True),
+    dict(lines=["Step 4", "Let more managers look"], d=2.0, step=True),
+    dict(lines=["Turn on discovery", "*so vetted managers can find you*"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "A no from one manager isn't a verdict on your content. Here's what to do with it.\n\n"
+    "Save this for the next no.\n\n"
+    "On TalentLoom only vetted companies can search for creators. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
