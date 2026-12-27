@@ -717,6 +717,49 @@ FEED = [
     "Save this for the next no.\n\n"
     "On TalentLoom only vetted companies can search for creators. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  # ---------------- Added Dec 27: Reel versions of p27, p28 and p16 for TikTok ----------------
+  # TikTok photo posts failed Dec 18 and Dec 20; every TikTok video since Dec 21 published.
+  # r21 replaces the TikTok p27 carousel (Jan 5 7pm), r22 the p28 carousel (Jan 7 7pm).
+  # r23 = video of p16 ("management contract", 86 TikTok views as a photo post), Jan 15 7pm. No new claims.
+  dict(id="r21", date="2027-01-05", time="19:00", kind="reel", scenes=[
+    dict(lines=["Posting a lot but not growing?", "*Check these 4*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "Your first second says what it's about"], d=2.2, step=True),
+    dict(lines=["Step 2", "One clear niche"], d=2.0, step=True),
+    dict(lines=["Step 3", "Reply in the first hour"], d=2.0, step=True),
+    dict(lines=["Step 4", "A rhythm you can keep"], d=2.0, step=True),
+    dict(lines=["When you're ready", "*let vetted managers find you*"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "Posting a lot and still stuck? Check these 4 things before you change everything.\n\n"
+    "Which one is your sticking point? Save this for your next slow week.\n\n"
+    "On TalentLoom only vetted companies can search for creators. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  dict(id="r22", date="2027-01-07", time="19:00", kind="reel", scenes=[
+    dict(lines=["Your media kit needs", "*these 4 things*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "Who you are in one line"], d=2.0, step=True),
+    dict(lines=["Step 2", "Current numbers, with the date"], d=2.2, step=True),
+    dict(lines=["Step 3", "Who watches"], d=2.0, step=True),
+    dict(lines=["Step 4", "Proof and contact"], d=2.0, step=True),
+    dict(lines=["TalentLoom builds your media kit", "*from your connected accounts*"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "A media kit doesn't need to be fancy. It needs these 4 things, and they need to be current.\n\n"
+    "Save this before your next pitch.\n\n"
+    "TalentLoom builds your media kit from your connected accounts. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+  dict(id="r23", date="2027-01-15", time="19:00", kind="reel", scenes=[
+    dict(lines=["Got a management contract?", "*Find these 4 lines first*"], d=2.0, instant=True),
+    dict(lines=["Line 1", "The commission"], d=2.0, step=True),
+    dict(lines=["Line 2", "The term, and if it auto-renews"], d=2.2, step=True),
+    dict(lines=["Line 3", "The way out"], d=2.0, step=True),
+    dict(lines=["Line 4", "The job, written down"], d=2.0, step=True),
+    dict(lines=["Can't find one?", "*Ask before you sign*"], d=2.4, statcard=True),
+    dict(lines=["Vetted managers, free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "A contract you can't explain back is a contract you shouldn't sign yet.\n\n"
+    "Save this for your next offer, and have someone you trust read the full contract too.\n\n"
+    "Every company on TalentLoom is vetted before it can search for creators. Free for creators 18+. Link in bio.\n\n"
+    + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
