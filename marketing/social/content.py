@@ -760,6 +760,22 @@ FEED = [
     "Save this for your next offer, and have someone you trust read the full contract too.\n\n"
     "Every company on TalentLoom is vetted before it can search for creators. Free for creators 18+. Link in bio.\n\n"
     + TAGS_CREATOR)),
+
+  # ---------------- Added Dec 29: Reel version of p12 for TikTok ----------------
+  # r24 = video of p12 ("30-day creator growth checklist"), without the December framing. Jan 17 7pm. No new claims.
+  dict(id="r24", date="2027-01-17", time="19:00", kind="reel", scenes=[
+    dict(lines=["Want to grow this month?", "*Do these 4 things*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "Pin your 3 best posts"], d=2.0, step=True),
+    dict(lines=["Step 2", "Put your niche in your bio"], d=2.0, step=True),
+    dict(lines=["Step 3", "Reply to every comment in the first hour"], d=2.2, step=True),
+    dict(lines=["Step 4", "Pitch 5 brands you already use"], d=2.0, step=True),
+    dict(lines=["Then make your profile", "*so vetted managers can find you*"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "Want to grow this month? Start with these 4 things.\n\n"
+    "Which one are you doing first? Tell us below, and save this for later.\n\n"
+    "On TalentLoom only vetted companies can search for creators. "
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
