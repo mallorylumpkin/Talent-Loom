@@ -776,6 +776,24 @@ FEED = [
     "Which one are you doing first? Tell us below, and save this for later.\n\n"
     "On TalentLoom only vetted companies can search for creators. "
     "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
+
+  # ---------------- Added Dec 31: new TikTok Reel on privacy + vetted discovery ----------------
+  # Safety/discovery topics (r12 fake agency 73, p14 get found, p16 contract) beat brand-deal how-tos
+  # over the holidays (r13 2, r15 6, r17 7). Features only from existing captions/Stories
+  # (hidden until discovery is on; fields public/companies-only/private; vetted companies). Jan 19 7pm.
+  dict(id="r25", date="2027-01-19", time="19:00", kind="reel", scenes=[
+    dict(lines=["Want a manager", "*but not a public profile?*"], d=2.0, instant=True),
+    dict(lines=["Step 1", "Your profile starts hidden"], d=2.0, step=True),
+    dict(lines=["Step 2", "Pick who sees each field"], d=2.0, step=True),
+    dict(lines=["Step 3", "Public, companies-only or private"], d=2.2, step=True),
+    dict(lines=["Step 4", "Turn on discovery when you're ready"], d=2.2, step=True),
+    dict(lines=["Only vetted companies", "*can search for creators*"], d=2.4, statcard=True),
+    dict(lines=["Free for creators 18+", "talentloom.live"], d=2.6, end=True),
+  ], caption=(
+    "You can be findable by managers without putting everything out there.\n\n"
+    "On TalentLoom your profile stays hidden until you turn on discovery, and every field can be "
+    "public, companies-only or private. Only vetted companies can search for creators.\n\n"
+    "Free for creators 18+. Link in bio.\n\n" + TAGS_CREATOR)),
 ]
 
 # ---------------- Stories: one a day, 9:00am ----------------
